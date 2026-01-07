@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "ai-chat-app",
-    "slug": "ai-chat-app",
+    "name": "rn-instantdb",
+    "slug": "rn-instantdb",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "aichatapp",
+    "scheme": "rninstantdb",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
@@ -37,12 +37,6 @@
           "dark": {
             "backgroundColor": "#000000"
           }
-        }
-      ],
-      [
-        "expo-image-picker",
-        {
-          "photosPermission": "The app accesses your photos to let you share them with your friends."
         }
       ]
     ],
